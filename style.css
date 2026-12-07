@@ -71,3 +71,24 @@ h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.15;letter-spacing:
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:45px;padding-block:70px}.hero-card{max-width:500px;width:100%;margin:auto}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}}
 @media(max-width:600px){.container{width:min(100% - 32px,1120px)}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#101827;padding:22px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:auto;padding-block:65px}.hero-card{min-height:330px;padding:25px}.section{padding-block:72px}.about-grid,.projects-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:18px 14px}.skill-card p{font-size:.82rem}.quick-facts{gap:18px}.education-card{grid-template-columns:1fr;gap:12px}.education-badge{width:max-content}.contact-inner{padding-top:70px}.contact-bottom{margin-top:65px}}
 @media(max-width:390px){.skills-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column;align-items:flex-start}.social-links{gap:15px;font-size:.8rem}}
+#experience .project-card {
+  padding: 24px;
+  margin-top: 24px;
+  border-radius: 18px;
+  line-height: 1.7;
+}
+
+#experience .project-card h3 {
+  font-size: 24px;
+  margin: 8px 0;
+}
+
+#experience .project-card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #60e0c0;
+}
+
+#experience .project-card p {
+  margin-top: 8px;
+}
